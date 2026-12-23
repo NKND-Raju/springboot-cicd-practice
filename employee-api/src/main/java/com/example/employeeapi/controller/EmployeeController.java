@@ -85,4 +85,8 @@ public class EmployeeController {
                 ? ResponseEntity.notFound().build()
                 : ResponseEntity.ok(employee);
     }
+    @GetMapping("/welcome")
+    public ResponseEntity<String> welcome() {
+        return ResponseEntity.ok("Welcome! CI/CD automated deployment is working.");
+    }
 }
